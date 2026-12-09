@@ -94,3 +94,7 @@ Django weather forecast application with city search, external API integration, 
 ### ${\color{#b06a9f}Tooling,\ Quality\ and\ Delivery}$
 
 ![Git](https://skillicons.dev/icons?i=git&theme=light "Git") ![GitHub](https://skillicons.dev/icons?i=github&theme=light "GitHub") ![GitHub Actions](https://skillicons.dev/icons?i=githubactions&theme=light "GitHub Actions") ![Vitest](https://skillicons.dev/icons?i=vitest&theme=light "Vitest") <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" title="Playwright" alt="Playwright" width="50" height="50"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/biome/biome-original.svg" title="Biome" alt="Biome" width="50" height="50"/> ![Vite](https://skillicons.dev/icons?i=vite&theme=light "Vite") ![Bun](https://skillicons.dev/icons?i=bun&theme=light "Bun") ![Docker](https://skillicons.dev/icons?i=docker&theme=light "Docker") ![Azure](https://skillicons.dev/icons?i=azure&theme=light "Microsoft Azure") ![Raspberry Pi](https://skillicons.dev/icons?i=raspberrypi&theme=light "Raspberry Pi")
+
+<p align="center">
+  <img src="assets/kiisu-retro.gif" alt="Retro pixel kitty with a pink bow and a beating heart" width="142" height="100" />
+</p>
